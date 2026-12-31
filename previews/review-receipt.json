@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 224640,
-    "path": "\\\\?\\C:\\github\\poiesis\\canberra-metro-station-platform\\dist\\canberra-metro-station-platform.10d",
+    "path": "\\/?/<workspace>/poiesis/canberra-metro-station-platform/dist/canberra-metro-station-platform.10d",
     "sha256": "513a75d26d85f9237b740e192ab73fcbd2a115394efa2ca322119062774671d2"
   },
   "textures": {
