@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 802496,
-    "path": "\\\\?\\C:\\github\\poiesis\\canberra-metro-station-platform\\dist\\canberra-metro-station-platform.10d",
+    "path": "canberra-metro-station-platform/dist/canberra-metro-station-platform.10d",
     "sha256": "f546c1cb5858e4feec6cc2cfd715a2fb005d8092ff7731c71473722290daead4"
   },
   "textures": {
     "asset_key": "outputs/canberra-metro-station-platform.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\canberra-metro-station-platform\\dist\\canberra-metro-station-platform.hmc",
+    "hmc_path": "canberra-metro-station-platform/dist/canberra-metro-station-platform.hmc",
     "hmc_sha256": "878cee336b9faee05e409bb9dbad26774d220658b302705479a6ef5fb1773533",
     "requested": 0,
     "resident": 0
