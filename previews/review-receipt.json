@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      183.75,
-      64.27999877929688,
-      183.75
+      187.40870666503906,
+      65.20587158203125,
+      187.40870666503906
     ],
     "bounds_min": [
-      -183.75,
-      0.0,
-      -183.75
+      -187.40870666503906,
+      -0.6288750171661377,
+      -187.40870666503906
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 738.9635009765625,
+    "camera_distance": 753.7249145507812,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      32.13999938964844,
+      32.28849792480469,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 738.9635009765625,
+    "requested_camera_distance": 753.7249145507812,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 13200,
-    "vertex_count": 6734,
+    "triangle_count": 57072,
+    "vertex_count": 28670,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 224640,
-    "path": "\\/?/<workspace>/poiesis/canberra-metro-station-platform/dist/canberra-metro-station-platform.10d",
-    "sha256": "513a75d26d85f9237b740e192ab73fcbd2a115394efa2ca322119062774671d2"
+    "bytes": 802496,
+    "path": "\\\\?\\C:\\github\\poiesis\\canberra-metro-station-platform\\dist\\canberra-metro-station-platform.10d",
+    "sha256": "f546c1cb5858e4feec6cc2cfd715a2fb005d8092ff7731c71473722290daead4"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/canberra-metro-station-platform.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\canberra-metro-station-platform\\dist\\canberra-metro-station-platform.hmc",
+    "hmc_sha256": "878cee336b9faee05e409bb9dbad26774d220658b302705479a6ef5fb1773533",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 234130,
-      "camera_distance_applied": 738.9635009765625,
-      "camera_distance_requested": 738.9635009765625,
+      "bytes": 684274,
+      "camera_distance_applied": 753.7249145507812,
+      "camera_distance_requested": 753.7249145507812,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        32.13999938964844,
+        32.28849792480469,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "57458869fb1d105840ddc8b6a10578191ba6d5dac98fc0da69c1f8172921fab9",
-      "width": 2048
+      "height": 768,
+      "sha256": "05086f3a94699e62a533f353371bb3661b10b4123a6facf0dcd26e0a3729213d",
+      "width": 768
     },
     {
-      "bytes": 148238,
-      "camera_distance_applied": 738.9635009765625,
-      "camera_distance_requested": 738.9635009765625,
+      "bytes": 673567,
+      "camera_distance_applied": 753.7249145507812,
+      "camera_distance_requested": 753.7249145507812,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        32.13999938964844,
+        32.28849792480469,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "a0718588510eb32d6bc8d7d0680e84ecfe6757c87bbae59e7546d63eee6c0a7b",
-      "width": 2048
+      "height": 768,
+      "sha256": "08bd9be12f9d2d1fd670dc9c3b9768fc319ae938e1b151772b66be5aa66d0389",
+      "width": 768
     },
     {
-      "bytes": 168095,
-      "camera_distance_applied": 738.9635009765625,
-      "camera_distance_requested": 738.9635009765625,
+      "bytes": 676130,
+      "camera_distance_applied": 753.7249145507812,
+      "camera_distance_requested": 753.7249145507812,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        32.13999938964844,
+        32.28849792480469,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "d8e15db274e3984a8cf0ac4e6e59f0a95408f8d44c0276cb29d68073212fbc4e",
-      "width": 2048
+      "height": 768,
+      "sha256": "1de11c84b1ead1c857f0ab7af3b4d8c198859d8f5f0951ba973d80ff82318331",
+      "width": 768
     }
   ]
 }
